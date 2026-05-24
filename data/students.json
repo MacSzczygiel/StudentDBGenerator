@@ -1,0 +1,50 @@
+[
+    {
+        "first_name": "e",
+        "last_name": "r",
+        "address": "q",
+        "index_number": "2",
+        "pesel": "81060916731",
+        "gender": "Mężczyzna"
+    },
+    {
+        "first_name": "q",
+        "last_name": "q",
+        "address": "q",
+        "index_number": "3",
+        "pesel": "64021988398",
+        "gender": "Mężczyzna"
+    },
+    {
+        "first_name": "Andrzej",
+        "last_name": "Kowalczyk",
+        "address": "Gdansk, ul. Morska 3",
+        "index_number": "4",
+        "pesel": "55013192455",
+        "gender": "Mężczyzna"
+    },
+    {
+        "first_name": "Anna",
+        "last_name": "Kaminska",
+        "address": "Wroclaw, ul. Polna 8",
+        "index_number": "5",
+        "pesel": "07270828149",
+        "gender": "Kobieta"
+    },
+    {
+        "first_name": "w",
+        "last_name": "w",
+        "address": "w",
+        "index_number": "7",
+        "pesel": "78092173564",
+        "gender": "Kobieta"
+    },
+    {
+        "first_name": "z",
+        "last_name": "z",
+        "address": "z",
+        "index_number": "8",
+        "pesel": "55032975338",
+        "gender": "Mężczyzna"
+    }
+]
